@@ -1,0 +1,12 @@
+[project]
+name = "rag-live"
+version = "0.1.0"
+description = "Minimal RAG chatbot for teaching"
+requires-python = ">=3.10"
+dependencies = [
+    "chromadb",
+    "groq",
+    "pypdf",
+    "python-dotenv",
+    "streamlit",
+]
